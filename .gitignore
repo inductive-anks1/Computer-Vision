@@ -1,0 +1,41 @@
+# IDE
+.idea/
+.vscode/
+*.swp
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.ipynb_checkpoints/
+.pytest_cache/
+.venv/
+venv/
+env/
+
+# OS
+Thumbs.db
+.DS_Store
+
+# ML artefacts (heavy — keep them local, not in git)
+data/raw/
+data/processed/
+data/augmented/
+data/synthetic/
+checkpoints/
+outputs/
+experiments/
+*.h5
+*.keras
+*.pt
+*.pth
+*.onnx
+*.tflite
+*.npy
+*.npz
+
+# Logs
+*.log
+runs/
+wandb/
+mlruns/
